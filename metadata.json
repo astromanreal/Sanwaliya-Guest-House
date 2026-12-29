@@ -1,0 +1,6 @@
+{
+  "name": "Sanwaliya Guest House",
+  "description": "Budget-friendly pilgrim stay in Madhuban, Shikharji, Giridih, Jharkhand 825329. Opposite Tera Panthi Kothi on Main Road — clean rooms, group stays, and calm yatra hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
